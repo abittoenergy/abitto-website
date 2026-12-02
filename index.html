@@ -9,7 +9,7 @@
   <meta property="og:title" content="Abitto Energy — Buy gas. Use gas. Track gas." />
   <meta property="og:description" content="Smart prepaid gas with real-time tracking and automatic leak shut-off." />
   <meta property="og:type" content="website" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%235d8c00'/%3E%3Cpath d='M16 6c1 4 6 6.5 6 12a6 6 0 0 1-12 0c0-2.5 1.2-4 2.5-5.3.3 1.8 1.2 2.8 2 3C14 12 14.5 8.5 16 6z' fill='white'/%3E%3C/svg%3E" />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -21,10 +21,7 @@
   <header class="nav" id="nav">
     <div class="container nav__inner">
       <a href="#top" class="logo" aria-label="Abitto Energy home">
-        <span class="logo__mark" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2c.8 3.4 5 5.4 5 10a5 5 0 0 1-10 0c0-2 1-3.3 2.1-4.4.2 1.5 1 2.3 1.6 2.5C10.6 8.9 10.9 5.1 12 2z"/></svg>
-        </span>
-        <span class="logo__text">Abitto<span>Energy</span></span>
+        <img src="assets/logo.png" alt="Abitto Energy" class="logo__img" width="745" height="252" />
       </a>
 
       <nav class="nav__links" id="navLinks" aria-label="Primary">
@@ -34,14 +31,14 @@
         <a href="#safety">Safety</a>
         <a href="#faq">FAQ</a>
         <div class="nav__mobile-cta">
-          <a href="#get-started" class="btn btn--ghost">Log in</a>
-          <a href="#get-started" class="btn btn--primary">Get started</a>
+          <a href="https://app.abittoenergy.com" class="btn btn--ghost">Log in</a>
+          <a href="https://app.abittoenergy.com" class="btn btn--primary">Get started</a>
         </div>
       </nav>
 
       <div class="nav__cta">
-        <a href="#get-started" class="nav__login">Log in</a>
-        <a href="#get-started" class="btn btn--primary btn--sm">Get started</a>
+        <a href="https://app.abittoenergy.com" class="nav__login">Log in</a>
+        <a href="https://app.abittoenergy.com" class="btn btn--primary btn--sm">Get started</a>
       </div>
 
       <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
@@ -62,7 +59,7 @@
             Pay only for the gas you use. Get real-time updates on your meter, top up in seconds, and never run out unexpectedly.
           </p>
           <div class="hero__actions reveal">
-            <a href="#get-started" class="btn btn--primary btn--lg">Get started
+            <a href="https://app.abittoenergy.com" class="btn btn--primary btn--lg">Get started
               <svg viewBox="0 0 24 24" class="ico"><path d="M7 17 17 7M8 7h9v9"/></svg>
             </a>
             <a href="#how" class="btn btn--outline btn--lg">See how it works</a>
@@ -334,7 +331,7 @@
               <div><span>Supply</span><strong class="red">Shut off</strong></div>
               <div><span>Status</span><strong>Awaiting review</strong></div>
             </div>
-            <a href="#get-started" class="btn btn--light btn--sm">View details</a>
+            <a href="https://app.abittoenergy.com" class="btn btn--light btn--sm">View details</a>
           </div>
           <div class="alert alert--ok">
             <span class="alert__ok-ico"><svg viewBox="0 0 24 24" class="ico"><path d="m5 12 5 5L20 7"/></svg></span>
@@ -416,10 +413,10 @@
           <h2>Never run out of gas unexpectedly again.</h2>
           <p>Join Abitto Energy and take control of how you buy, use and track your gas.</p>
           <div class="cta__actions">
-            <a href="#" class="btn btn--light btn--lg">Create account
+            <a href="https://app.abittoenergy.com" class="btn btn--light btn--lg">Create account
               <svg viewBox="0 0 24 24" class="ico"><path d="M7 17 17 7M8 7h9v9"/></svg>
             </a>
-            <a href="#" class="btn btn--outline-light btn--lg">Log in</a>
+            <a href="https://app.abittoenergy.com" class="btn btn--outline-light btn--lg">Log in</a>
           </div>
         </div>
       </div>
@@ -431,10 +428,7 @@
     <div class="container footer__grid">
       <div class="footer__brand">
         <a href="#top" class="logo" aria-label="Abitto Energy home">
-          <span class="logo__mark" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2c.8 3.4 5 5.4 5 10a5 5 0 0 1-10 0c0-2 1-3.3 2.1-4.4.2 1.5 1 2.3 1.6 2.5C10.6 8.9 10.9 5.1 12 2z"/></svg>
-          </span>
-          <span class="logo__text">Abitto<span>Energy</span></span>
+          <img src="assets/logo.png" alt="Abitto Energy" class="logo__img" width="745" height="252" />
         </a>
         <p>Buy gas. Use gas. Track gas.<br />Smart prepaid gas for homes and businesses.</p>
       </div>
@@ -449,8 +443,8 @@
         <h4>Support</h4>
         <a href="#faq">FAQ</a>
         <a href="mailto:hello@abittoenergy.com">Contact us</a>
-        <a href="#get-started">Log in</a>
-        <a href="#get-started">Sign up</a>
+        <a href="https://app.abittoenergy.com">Log in</a>
+        <a href="https://app.abittoenergy.com">Sign up</a>
       </div>
       <div>
         <h4>Legal</h4>

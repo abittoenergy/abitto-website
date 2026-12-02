@@ -73,7 +73,8 @@ button { font: inherit; cursor: pointer; }
 .nav.is-scrolled { background: rgba(255, 255, 255, .82); backdrop-filter: saturate(180%) blur(14px); box-shadow: 0 1px 0 var(--line); }
 .nav__inner { display: flex; align-items: center; justify-content: space-between; height: 72px; gap: 24px; }
 .logo { display: inline-flex; align-items: center; gap: 10px; font-family: var(--font-display); font-weight: 700; font-size: 21px; letter-spacing: -.03em; color: var(--green); }
-.logo__text { display: inline-flex; }
+.logo__img { height: 54px; width: auto; display: block; }
+.footer .logo__img { height: 64px; }
 .logo__mark { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 10px; background: var(--green); color: #fff; }
 .logo__mark svg { width: 18px; height: 18px; }
 .nav__links { display: flex; gap: 6px; }
